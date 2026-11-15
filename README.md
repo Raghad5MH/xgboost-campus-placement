@@ -147,7 +147,7 @@ The notebook downloads the dataset automatically with `kagglehub`. You may need 
 |---|---|
 | Fahad Al-Nahi | [@Skkinner](https://github.com/Skkinner) |
 | Basma Almuntaser | [@Basmaalmuntaser](https://github.com/username) |
-| Raghad Alharbi | [@username](https://github.com/username) |
+| Raghad Alharbi | [@Raghad5MH](https://github.com/Raghad5MH) |
 | Reham | [@username](https://github.com/username) |
 
 ---
