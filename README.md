@@ -1,4 +1,4 @@
-# XGBoost: Learning From Mistakes — Campus Placement Prediction
+# XGBoost: Learning From Mistakes — Campus Placement Prediction 
 
 Predicting whether an MBA student gets **placed** in a job using **XGBoost**, with leakage-safe preprocessing and a tuned decision threshold.
 
